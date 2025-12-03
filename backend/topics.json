@@ -1,0 +1,78 @@
+[
+  {
+    "id": "derivative-x-squared",
+    "name": "Derivative of x²",
+    "description": "Learn how to visualize and understand the derivative of the function f(x) = x². See how the slope changes as we move along the curve.",
+    "category": "calculus",
+    "scene_file": "derivative_x_squared.py",
+    "scene_class": "DerivativeXSquared",
+    "parameters": {
+      "function": "x^2",
+      "range": [-3, 3]
+    }
+  },
+  {
+    "id": "riemann-sums",
+    "name": "Riemann Sums",
+    "description": "Understand integrals through Riemann sums. See how approximating area with rectangles converges to the exact integral as we increase the number of rectangles.",
+    "category": "calculus",
+    "scene_file": "riemann_sums.py",
+    "scene_class": "RiemannSums",
+    "parameters": {
+      "function": "0.3*(x-2)^2 + 1.5",
+      "bounds": [1, 5],
+      "n_rectangles": 8
+    }
+  },
+  {
+    "id": "integral-intro",
+    "name": "Introduction to Integrals",
+    "description": "Discover what integrals represent: the area under a curve. Learn the fundamental connection between derivatives and integrals.",
+    "category": "calculus",
+    "scene_file": "integral_intro.py",
+    "scene_class": "IntegralIntro",
+    "parameters": {
+      "function": "0.5*sin(x) + 2.5",
+      "bounds": [0, 4]
+    }
+  },
+  {
+    "id": "pythagorean-theorem",
+    "name": "Pythagorean Theorem",
+    "description": "Visual proof of the Pythagorean theorem: a² + b² = c². See how the areas of squares relate to the sides of a right triangle.",
+    "category": "geometry",
+    "scene_file": "pythagorean.py",
+    "scene_class": "PythagoreanTheorem",
+    "parameters": {
+      "a": 3,
+      "b": 4
+    }
+  },
+  {
+    "id": "sine-wave",
+    "name": "Sine Wave Animation",
+    "description": "Explore the sine function and its properties. Watch how the wave oscillates and understand amplitude, frequency, and phase.",
+    "category": "trigonometry",
+    "scene_file": "sine_wave.py",
+    "scene_class": "SineWave",
+    "parameters": {
+      "amplitude": 2,
+      "frequency": 1,
+      "phase": 0
+    }
+  },
+  {
+    "id": "quadratic-formula",
+    "name": "Quadratic Formula",
+    "description": "Visualize the quadratic formula and see how it finds the roots of a quadratic equation. Understand the discriminant and its meaning.",
+    "category": "algebra",
+    "scene_file": "quadratic_formula.py",
+    "scene_class": "QuadraticFormula",
+    "parameters": {
+      "a": 1,
+      "b": -5,
+      "c": 6
+    }
+  }
+]
+
