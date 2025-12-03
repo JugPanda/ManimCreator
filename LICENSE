@@ -1,0 +1,45 @@
+MIT License
+
+Copyright (c) 2025 ManimCreator Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Manim Community Edition License
+
+This project uses Manim Community Edition (ManimCE), which is released under the MIT License.
+
+### Commercial Usage
+
+ManimCE is allowed for commercial and for-profit usage. You are permitted to:
+
+- Use Manim in commercial or for-profit projects
+- Render animations for users in a paid platform
+- Build proprietary applications using Manim
+- Sell access to Manim-generated materials
+- Include Manim rendering pipelines in SaaS applications
+
+### Requirements
+
+- Keep the MIT license notice within the dependency (standard when installing via pip)
+- Do not use 3Blue1Brown's branding, assets, or distinctive visual styles unless you recreate them yourself
+
+For more information, visit: https://www.manim.community/
+

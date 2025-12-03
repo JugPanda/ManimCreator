@@ -181,7 +181,24 @@ class YourScene(Scene):
 
 ## 📝 License
 
-MIT License
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+### Manim Community Edition
+
+This project uses **Manim Community Edition (ManimCE)**, which is also released under the MIT License.
+
+**Commercial Usage:** ManimCE is fully allowed for commercial and for-profit usage. You can:
+- Use Manim in commercial or for-profit projects
+- Render animations for users in a paid platform
+- Build proprietary applications using Manim
+- Sell access to Manim-generated materials
+- Include Manim rendering pipelines in SaaS applications
+
+**Requirements:**
+- Keep the MIT license notice within the dependency (standard when installing via pip)
+- Do not use 3Blue1Brown's branding, assets, or distinctive visual styles unless you recreate them yourself
+
+For more information about Manim licensing, visit: https://www.manim.community/
 
 ## 🙏 Acknowledgments
 
